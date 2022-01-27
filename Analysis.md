@@ -1,3 +1,5 @@
+# Main entities
+
 1. Users:
 - CRUD
 - Activities: create game, add money, send msg...
@@ -17,16 +19,21 @@ PJs
 coins
 players
 
+
+
 3. Message
 
 4. Money
 
 
 
-
-
-
-
 * * Tournaments
+
+
+# Database
+
+* Docker
+* MySQL
+
 
 
