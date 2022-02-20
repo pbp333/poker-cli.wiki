@@ -1,9 +1,7 @@
+```
 createUser user1
-
 createUser user2
-
 createUser user3
-
 addBalance user1 500 PayPal
 addBalance user2 400 Stripe
 addBalance user3 700 PayPal
@@ -19,3 +17,4 @@ bet user2 50
 check user2
 check user3
 calculateWinner game1
+```
