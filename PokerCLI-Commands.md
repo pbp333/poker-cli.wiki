@@ -1,22 +1,22 @@
 # PokerCLI commands
 
 ## Create user
-createUser <username>
+`createUser <username>`
 
 ## Create competitive game
-createCompetitiveGame <game name> <game owner> <max players> <buy in> <initial player pot> <bet>
+`createCompetitiveGame <game name> <game owner> <max players> <buy in> <initial player pot> <bet>`
 
 ## Create friendly game
-createFriendlyGame <game name> <game owner>
+`createFriendlyGame <game name> <game owner>`
 
 ## Join game
-joinGame <username> <game name>
+`joinGame <username> <game name>`
 
 ## Deal cards
-dealCards <game name>
+`_dealCards <game name>_`
 
 ## List games
-listGames <username>
+`listGames <username>`
 
 
 ## TODO
